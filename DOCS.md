@@ -43,10 +43,11 @@ This documentation is written for people who have some experience with programmi
 * Nodes represent objects. But programs consist of relations between objects! These are specified by directed edges, or arrows, between nodes.
 * An edge from B to A colloquially means "evaluate A with input B".
 
-<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/fx.jpg" height="100" title="A simple function">
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/fx.jpg" height="150" title="A simple function">
+
 * Edges from B and C to A means "evaluate A with inputs B and C".
 
-[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/3plus8.jpg|alt=plus_example]]
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/3plus8.jpg" height="150" title="Plus example">
 
 | Do this            | On this                      | To...                   |
 | ------------------ | ---------------------------- | ----------------------- |
@@ -61,11 +62,11 @@ This documentation is written for people who have some experience with programmi
 * By default, inputs in Vambda are ordered _alphabetically by the names of their inputs_.
   * For example: if the two nodes which are inputs to F are named 'a' and 'b', they will evaluate as F(a, b) not F(b, a).
 
-[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/xminusy.jpg|alt=x_minus_y]] Evaluates to `x - y`, not `y - x`
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/xminusy.jpg" height="150" title="Ordered example">
 
 * This can be controlled using *edge names*. If an edge into a node is named, the name of that edge will be used for determining evaluation order, instead of the name of the node.
 
-[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/orderedminus.jpg|alt=60_minus_5]] Evaluates to `60 - 5`, not `5 - 60`
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/orderedminus.jpg" height="150" title="Ordered example 2">
 
 * This alphabetical evaluation is confusing at first! But it makes the UI really clean, and enables some very neat behaviour which will become apparent soon.
 * Best practice: if there's any potential confusion, *label your edges*.

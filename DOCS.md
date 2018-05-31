@@ -4,7 +4,7 @@ This documentation is written for people who have some experience with programmi
 
 ## Basic Layout
 
-[[https://github.com/mikeheaton/vambda/docs/images/overview.jpg|alt=canvas_overview]]
+[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/overview.jpg|alt=canvas_overview]]
 
 1. Canvas area: where programs are designed and drawn.
 2. Program results: click 'run' to run the program on the canvas. The result will be printed (prefaced by '>>'), along with the program compiled to Scheme.

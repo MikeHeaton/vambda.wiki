@@ -66,7 +66,7 @@ This documentation is written for people who have some experience with programmi
 
 * This can be controlled using *edge names*. If an edge into a node is named, the name of that edge will be used for determining evaluation order, instead of the name of the node.
 
-![image](./images/minusmn.png)
+[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/orderedminus.jpg|alt=60_minus_5]] Evaluates to `60 - 5`, not `5 - 60`
 
 * This alphabetical evaluation is confusing at first! But it makes the UI really clean, and enables some very neat behaviour which will become apparent soon.
 * Best practice: if there's any potential confusion, *label your edges*.
@@ -80,7 +80,7 @@ This documentation is written for people who have some experience with programmi
 * This will be easiest to understand using an example. We'll write a function which adds 2 to an input value.
 * To designate a group of nodes as a function, highlight them all _(shift + drag)_ and press 'l'.
 
-![image](./images/selectedNodes.png) _--> press 'L' -->_ ![image](./images/basicFunction.png)
+[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/unfunctionified.jpg|alt=to_be_functionified]]  _--> press 'L' -->_ [[https://github.com/MikeHeaton/vambda/blob/master/docs/images/functionified.jpg|alt=functionified]]
 
 * A function has to be closed: you can't have edges across a function border! The function will automatically expand to include all nodes attached to any node inside it. So we only actually had to select any one of the nodes in the group before pressing 'l'.
 * In the above example, Vambda doesn't know which of the nodes in the function is a variable. When evaluating the example above, Vambda would look for an already defined variable called 'x' and raise an error when x can't be found.

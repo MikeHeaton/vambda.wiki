@@ -80,7 +80,7 @@ This documentation is written for people who have some experience with programmi
 * This will be easiest to understand using an example. We'll write a function which adds 2 to an input value.
 * To designate a group of nodes as a function, highlight them all _(shift + drag)_ and press 'l'.
 
-[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/unfunctionified.jpg|alt=to_be_functionified]]  _--> press 'L' -->_ [[https://github.com/MikeHeaton/vambda/blob/master/docs/images/functionified.jpg|alt=functionified]]
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/unfunctionified.jpg" height="300" title="To be functionified">  _--> press 'L' -->_ <img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/functionified.jpg" height="300" title="functionified">
 
 * A function has to be closed: you can't have edges across a function border! The function will automatically expand to include all nodes attached to any node inside it. So we only actually had to select any one of the nodes in the group before pressing 'l'.
 * In the above example, Vambda doesn't know which of the nodes in the function is a variable. When evaluating the example above, Vambda would look for an already defined variable called 'x' and raise an error when x can't be found.

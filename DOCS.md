@@ -43,6 +43,7 @@ This documentation is written for people who have some experience with programmi
 * Nodes represent objects. But programs consist of relations between objects! These are specified by directed edges, or arrows, between nodes.
 * An edge from B to A colloquially means "evaluate A with input B".
 
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/fx.jpg" width="50" height="100" title="A simple function">
 ![a_simple_function](https://github.com/MikeHeaton/vambda/blob/master/docs/images/fx.jpg)
 
 * Edges from B and C to A means "evaluate A with inputs B and C".

@@ -62,7 +62,7 @@ This documentation is written for people who have some experience with programmi
 * By default, inputs in Vambda are ordered _alphabetically by the names of their inputs_.
   * For example: if the two nodes which are inputs to F are named 'a' and 'b', they will evaluate as F(a, b) not F(b, a).
 
-|[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/xminusy.jpg|alt=x_minus_y]]|Evaluates to `x - y`, not `y - x`|
+[[https://github.com/MikeHeaton/vambda/blob/master/docs/images/xminusy.jpg|alt=x_minus_y]] Evaluates to `x - y`, not `y - x`
 
 * This can be controlled using *edge names*. If an edge into a node is named, the name of that edge will be used for determining evaluation order, instead of the name of the node.
 

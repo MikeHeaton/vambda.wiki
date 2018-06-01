@@ -4,7 +4,7 @@
 <table>
 <col width="20%"><col width="30%"><col width="50%">
 <th>Do This</th><th>On This</th><th>To...</th>
-  <tr><td colspan="3" "background-color:blue"><b>UI</b></td></tr>
+  <tr><td colspan="3" "color:blue"><b>UI</b></td></tr>
   <tr><td>Click + drag</td><td>Empty space</td><td>Pan the canvas</td></tr>
 <tr><td>Mouse scroll</td><td>Empty space</td><td>Zoom the canvas</td></tr>
 <tr><td>Click</td><td>'run'</td><td>Compile and run the contents of the canvas.</td></tr>

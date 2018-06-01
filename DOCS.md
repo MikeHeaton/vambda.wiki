@@ -100,32 +100,13 @@ This documentation is written for people who have some experience with programmi
   * In particular: if your input edges have the same labels as your variables inside the function then the inputs will match to the function exactly.
   * This is recommended wherever possible, but not enforced.
 
-![image](./images/multiVariablesWithSameNames.png)
-
-![image](./images/multiVariablesWithDifferentNames.png)
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/namingofinputs.jpg" height="350" title="Naming of input variables">
 
 * Creating an edge from a lambda function L _to_ another node A will evaluate A with L as an input. A is a higher-order function.
   * This can be a confusing concept, but it's absolutely key to understanding any functional programming language.
+  * The below statement evaluates to 16.
 
-![image](./images/higherOrderFunction.png)
-
-
-#### Nested functions (Advanced!)
-
-* It's perfectly possible to define functions inside of other functions. In fact, we will want to use input variables from the outer function inside the definition of the inner function!
-* But Vambda needs to be able to tell which input variables 'belong' to the inner function, and which belong to the outer function.
-* For example, take the picture below. G could be a function of two variables x and y, but F could also be a function of x instead.
-
-![image](./images/nestedMultivariateFunctions.png)
-
-* By default, Vambda assumes that every node marked as an input variable belongs to the scope just above it. That is, the innermost scope wrapping it. So in the example, x and y are both variables of G.
-* We can override this by specifying a lambda function's variables explicitly. To do this: press 'r' while the lambda bubble is selected, and enter the names of any names you want to explicitly make variables of this function as a comma-separated list.
-* Variables which belong to a scope other than the innermost one also must *not* be designated as a variable in a diamond. By convention, we use a square instead to show that the node is a variable, but of an upper scope.
-  * This is not enforced, and you could make the node a circle as usual.
-  * But if it is a diamond, Vambda will look for its value in the scope immediately above which will create unexpected behaviour.
-* For example, in this picture, F is a function of a and x and G is a function of y only.
-
-![image](./images/nestedMultivariateFunctions2.png)
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/higherorderfunctions.jpg" height="350" title="Naming of input variables">
 
 
 ### 5. Defining
@@ -136,33 +117,44 @@ This documentation is written for people who have some experience with programmi
 * Creating edges to or from a define bubble won't do anything and should be avoided.
 * To use a defined function, call it using its name.
 
-![image](./images/definedFunction.png)
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/definefunction.jpg" height="350" title="Define a named function">
 
 * You can wrap any group of nodes in a define bubble! When you call the bubble by name, it will evaluate its contents and pass the result.
 
-![image](./images/intermediateDefine.png)
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/nesteddefines.jpg" height="350" title="A more complex use of define.">
 
 | Do this  | On this                         | To...                     |
 | ---------| ------------------------------- | ------------------------- |
 | 'd'      | A selected group of nodes       | Define the group.         |
 
 
-### Constructing a program
+#### 6. Nested functions (Advanced!)
 
+* It's perfectly possible to define functions inside of other functions. When we do so, we may want to use the input variables of the outer function inside the definition of the inner function!
+* But Vambda needs to be able to tell which input variables 'belong' to the inner function, and which belong to the outer function.
+* For example, take the picture below. Is `G` a function of two variables `x` and `y`? It could be the case that `F` could be a function of `x` and `G` could be a function of `y`. At first glance this looks ambiguous.
+
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/nestedfunctions.jpg" height="350" title="An ambiguous nested definition.">
+
+* We need to resolve this ambiguity. By default, Vambda assumes that every node marked as an input variable belongs to the scope just above it. That is, the innermost scope wrapping it. So in the above example, `x` and `y` are both variables of `G`.
+* We can override this by specifying a lambda function's variables explicitly. To do this: press 'r' while the lambda bubble is selected, and enter the names of any names you want to explicitly make variables of this function as a comma-separated list.
+* Variables which belong to a scope other than the innermost one also must *not* be designated as a variable in a diamond. By convention, we use a square instead to show that the node is a variable, but of an upper scope.
+  * This is not enforced, and you could make the node a circle as usual.
+  * The important thing is: if it is a diamond, Vambda will look for its value in the scope immediately above which will create unexpected behaviour.
+* For example, in this picture, `F` is a function of `x` and `G` is a function of `y` only.
+
+<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/scopingvariables.jpg" height="350" title="Ambiguity resolved!.">
 
 
 ### 6. Scoping
 
 * Scoping in Vambda is lexical. Thinking visually, this means it's _nested_.
 * Every definition and function bubble defines a scope, consisting of everything directly inside it. The top level canvas is also a scope.
-* Code inside a scope has access to definitions made *on the same level or above*. An example:
-
-![image](./images/variableScopes.png)
-
-* Vambda will work out intelligently (TODO) in which order to execute your definitions in the same scope.
+* Code inside a scope has access to definitions made *on the same level or above*. 
+* Vambda will work out intelligently in which order to resolve your definitions in the same scope.
 * Definitions must not be circular!
 * An 'execution' is a single connected node group which is not wrapped in a definition. Note that lambda function bubbles form parts of, or the entirety of, executions.
-* Each scope can contain zero or more definitions (groups of nodes wrapped in definition bubbles) but must contain *exactly one execution*.
+* Each scope can contain zero or more definitions (groups of nodes wrapped in definition bubbles) but must contain *exactly one execution*, because definitions don't return any value.
 * The execution in the top level scope is the 'entry point' to the program, that which is evaluated first.
 
 
@@ -174,5 +166,5 @@ This documentation is written for people who have some experience with programmi
 | -------------------------- | ----------------- | ------------------------- |
 | 'c' + click                | Empty space       | Create a text comment.    |
 | 'c' + click + drag         | Empty space       | Freehand draw a comment.  |
-| click + drag               | A comment         | Reposition the comment.   |
+| click + drag               | A comment         | Reposition the comment. NOTE: known bug in 0.3.0, text and scribble comments will move off-center when selected in this way. Drag towards the top-left of the screen to relocate the comments.  |
 | click + hold + 'backspace' | A comment         | Delete the comment.      |      

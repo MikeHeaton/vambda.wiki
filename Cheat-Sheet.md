@@ -1,7 +1,7 @@
 <table>
-  <th><td>Do This</td><td>On This</td><td>On This</td><td>To...</td></th>
+  <th><td>Do This</td><td>On This</td><td>To...</td></th>
   <tr><td colspan="3">UI</td></tr>
-  <th><td>Click + drag</td><td>Empty space</td><td>On This</td><td>Pan the canvas</td></th>
+  <th><td>Click + drag</td><td>Empty space</td><td>Pan the canvas</td></th>
 </table>
 
 | Do this       | On this       | To...                   |

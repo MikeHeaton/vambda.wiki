@@ -1,40 +1,29 @@
 <table>
 <th>Do This</th><th>On This</th><th>To...</th>
   <tr><td colspan="3">UI</td></tr>
-  <th><td>Click + drag</td><td>Empty space</td><td>Pan the canvas</td></th>
+  <td>Click + drag</td><td>Empty space</td><td>Pan the canvas</td>
+<td>Mouse scroll</td><td>Empty space</td><td>Zoom the canvas</td>
+<td>Click</td><td>'run'</td><td>Compile and run the contents of the canvas.</td>
+<td>Click</td><td>'save'</td><td>Download the canvas contents to your computer.</td>
+<td>Click</td><td>'Choose file'</td><td>Choose a file from your computer to load.</td>
+<td>Click</td><td>'Load'</td><td>Load the chosen file onto the canvas.</td>
+<tr><td colspan="3">Nodes</td></tr>
+<td>Click</td><td>A node or edge</td><td>Select the node or edge</td>
+<td>Shift+click - drag</td><td>Empty space</td><td>Select a group of nodes & edges</td>
+<td>Click - drag</td><td>A node or group of nodes</td><td>Move the node(s) around</td>
+<td>Double click</td><td>Empty space</td><td>Create a new node</td>
+<td>'e' + click</td><td>Empty space</td><td>Create a new node: if another node A is already selected, this will create an edge from A to the new node.</td>
+<td>'w' + click</td><td>Empty space</td><td>Create a new node: if another node A is already selected, this will create an edge from the new node to A.</td>
+<td>'e' + click</td><td>Node B, with node(s) A selected</td><td>Create an edge A -> B </td>
+<td>'w' + click</td><td>Node B, with node(s) A selected</td><td>Create an edge B -> A </td>
+<td>'backspace'</td><td>Selected nodes and/or edges</td><td>Delete the elements</td>
+<td>'r'</td><td>A selected node or edge</td><td>Rename the element</td>
+<td>xxxxxxxx</td><td>yyyyyyyyy</td><td>zzzzzzzzzz</td>
+<td>xxxxxxxx</td><td>yyyyyyyyy</td><td>zzzzzzzzzz</td>
+<td>xxxxxxxx</td><td>yyyyyyyyy</td><td>zzzzzzzzzz</td>
+<td>xxxxxxxx</td><td>yyyyyyyyy</td><td>zzzzzzzzzz</td>
+<td>xxxxxxxx</td><td>yyyyyyyyy</td><td>zzzzzzzzzz</td>
 </table>
-
-
-
-<th><td>Do This</td><td>On This</td><td>To...</td></th>
-| Do this       | On this       | To...                   |
-| ------------- | ------------- | ----------------------- |
-| *B
-| Click + drag  | Empty space   | Pan the canvas          |
-| Mouse scroll  | Empty space   | Zoom the canvas |
-| Click         | 'run'         | Compile and run the contents of the canvas. |
-| Click         | 'save'        | Download the canvas contents to your computer.       |
-| Click         | 'Choose file' | Choose a file from your computer to load. |
-| Click         | 'Load'        | Load the chosen file onto the canvas. |
-| ------------------ | ------------------------ | ----------------------- |
-| Click              | A node                   | Select the node         |
-| Shift+click - drag | Empty space              | Select a group of nodes & edges |
-| Click - drag       | A node or group of nodes | Move the node(s) around |
-| Double click       | Empty space              | Create a new node       |
-| 'e' + click        | Empty space              | Create a new node: if another node A is already selected, this will create an edge from A to the new node. |
-| 'w' + click        | Empty space              | Create a new node: if another node A is already selected, this will create an edge from the new node to A. |
-| 'backspace'        | A selected node(s)       | Delete the node(s)      |
-| 'r'                | A selected node          | Rename the node         |
-
-### 2. Edges
-* Nodes represent objects. But programs consist of relations between objects! These are specified by directed edges, or arrows, between nodes.
-* An edge from B to A colloquially means "evaluate A with input B".
-
-<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/fx.jpg" height="150" title="A simple function">
-
-* Edges from B and C to A means "evaluate A with inputs B and C".
-
-<img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/3plus8.jpg" height="150" title="Plus example">
 
 | Do this            | On this                      | To...                   |
 | ------------------ | ---------------------------- | ----------------------- |

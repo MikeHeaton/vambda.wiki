@@ -132,7 +132,7 @@ This documentation is written for people who have some experience with programmi
 
 * It's perfectly possible to define functions inside of other functions. When we do so, we may want to use the input variables of the outer function inside the definition of the inner function!
 * But Vambda needs to be able to tell which input variables 'belong' to the inner function, and which belong to the outer function.
-* For example, take the picture below. Is `G` a function of two variables `x` and `y`? It could be the case that `F` could be a function of `x` and `G` could be a function of `y`. At first glance this looks ambiguous.
+* For example, take the picture below. Is `G` a function of two variables `x` and `y`? It could instead be the case that `F` could be a function of `x` and `G` could be a function of `y`. At first glance this looks ambiguous.
 
 <img src="https://github.com/MikeHeaton/vambda/blob/master/docs/images/nestedfunctions.jpg" height="350" title="An ambiguous nested definition.">
 

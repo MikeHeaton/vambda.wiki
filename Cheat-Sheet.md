@@ -1,9 +1,12 @@
 <table>
-  <th><td>Do This</td><td>On This</td><td>To...</td></th>
+<th>Do This</th><th>On This</th><th>To...</th>
   <tr><td colspan="3">UI</td></tr>
   <th><td>Click + drag</td><td>Empty space</td><td>Pan the canvas</td></th>
 </table>
 
+
+
+<th><td>Do This</td><td>On This</td><td>To...</td></th>
 | Do this       | On this       | To...                   |
 | ------------- | ------------- | ----------------------- |
 | *B

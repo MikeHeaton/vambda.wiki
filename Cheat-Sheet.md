@@ -1,13 +1,13 @@
 <table>
 <th>Do This</th><th>On This</th><th>To...</th>
-  <tr><td colspan="3">*UI*</td></tr>
+  <tr><td colspan="3"><br>UI</br></td></tr>
   <tr><td>Click + drag</td><td>Empty space</td><td>Pan the canvas</td></tr>
 <tr><td>Mouse scroll</td><td>Empty space</td><td>Zoom the canvas</td></tr>
 <tr><td>Click</td><td>'run'</td><td>Compile and run the contents of the canvas.</td></tr>
 <tr><td>Click</td><td>'save'</td><td>Download the canvas contents to your computer.</td></tr>
 <tr><td>Click</td><td>'Choose file'</td><td>Choose a file from your computer to load.</td></tr>
 <tr><td>Click</td><td>'Load'</td><td>Load the chosen file onto the canvas.</td></tr>
-<tr><td colspan="3">*Nodes and Edges*</td></tr>
+<tr><td colspan="3"><br>Nodes and Edges</br></td></tr>
 <tr><td>Click</td><td>A node or edge</td><td>Select the node or edge</td></tr>
 <tr><td>Shift+click - drag</td><td>Empty space</td><td>Select a group of nodes & edges</td></tr>
 <tr><td>Click - drag</td><td>A node or group of nodes</td><td>Move the node(s) around</td></tr>
